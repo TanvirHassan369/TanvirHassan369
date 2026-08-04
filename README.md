@@ -73,7 +73,6 @@ Email Me 👉 ✉️ **tanvir8817@gmail.com** For Collaboration/Project or Anyth
   
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=TanvirHassan369&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" style="max-width: 100%; height: 195px; max-height: 220px;" />
 
-   <img src="https://streak-stats.demolab.com/?user=TanvirHassan369&theme=dark&hide_border=false" width="70%"/>
 </div>
 <br/>
 
